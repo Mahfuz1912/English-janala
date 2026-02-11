@@ -1,0 +1,27 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.bangla-font {
+  font-family: "Hind Siliguri", sans-serif;
+}
+
+.custom-btn {
+  color: #422AD5;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: #422AD5 solid 1px;
+  background-color: transparent;
+}
+
+.custom-btn:hover {
+  background-color: #422AD5;
+  color: white;
+}
+
+.a.active {
+  background-color: #422AD5;
+  color: white;
+}
